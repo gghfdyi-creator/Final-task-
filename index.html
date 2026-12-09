@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="الصفحة الشخصية لفادي سامح شنوده منير">
+    <title>الصفحة الشخصية | فادي سامح شنوده منير</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navbar" aria-label="القائمة الرئيسية">
+            <a class="brand" href="#home">صفحتي الشخصية</a>
+            <div class="nav-links">
+                <a href="#about">نبذة عني</a>
+                <a href="#skills">اهتماماتي</a>
+                <a href="#contact">التواصل</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">مرحباً بك في موقعي</p>
+                <h1>فادي سامح شنوده منير</h1>
+                <h2>طالب نظم معلومات الأعمال</h2>
+                <p class="intro">
+                    أتعلم تصميم وتطوير صفحات الويب، وأسعى إلى تنمية مهاراتي
+                    في التكنولوجيا والبرمجة وبناء تجارب رقمية مفيدة.
+                </p>
+                <div class="hero-actions">
+                    <button id="welcomeBtn" class="button primary" type="button">اضغط لرسالة ترحيب</button>
+                    <a class="button secondary" href="#about">اعرف المزيد</a>
+                </div>
+                <p id="welcomeMessage" class="welcome-message" role="status" aria-live="polite"></p>
+            </div>
+            <div class="hero-mark" aria-hidden="true">
+                <span>FS</span>
+                <small>MY PROFILE</small>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="section-heading">
+                <p class="eyebrow">من أنا؟</p>
+                <h2>نبذة تعريفية</h2>
+            </div>
+            <article class="content-card">
+                <p>
+                    أنا فادي سامح شنوده منير، طالب في قسم نظم معلومات الأعمال.
+                    أهتم بمجال الحاسب وتكنولوجيا المعلومات، وخاصة تصميم صفحات
+                    الويب باستخدام HTML وCSS، وأتعلم JavaScript لإضافة التفاعل
+                    إلى المواقع.
+                </p>
+            </article>
+        </section>
+
+        <section class="section" id="skills">
+            <div class="section-heading">
+                <p class="eyebrow">ما الذي أتعلمه؟</p>
+                <h2>اهتماماتي ومهاراتي</h2>
+            </div>
+            <div class="cards-grid">
+                <article class="info-card">
+                    <span class="card-number">01</span>
+                    <h3>HTML</h3>
+                    <p>إنشاء هيكل صفحات الويب وتنظيم المحتوى والعناصر.</p>
+                </article>
+                <article class="info-card">
+                    <span class="card-number">02</span>
+                    <h3>CSS</h3>
+                    <p>تنسيق الصفحات واختيار الألوان والخطوط وتصميم واجهات متجاوبة.</p>
+                </article>
+                <article class="info-card">
+                    <span class="card-number">03</span>
+                    <h3>JavaScript</h3>
+                    <p>إضافة التفاعل والحركة والاستجابة لأحداث المستخدم داخل الصفحة.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="contact">
+            <div class="section-heading">
+                <p class="eyebrow">ابقَ على تواصل</p>
+                <h2>معلومات التواصل</h2>
+            </div>
+            <article class="content-card contact-card">
+                <p>يمكنك التواصل معي عبر البريد الإلكتروني:</p>
+                <a href="mailto:student@example.com" dir="ltr">student@example.com</a>
+                <small>يمكنك استبدال البريد الإلكتروني ببريدك الشخصي قبل النشر.</small>
+            </article>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>© 2026 فادي سامح شنوده منير — جميع الحقوق محفوظة</p>
+    </footer>
+
+    <button id="themeBtn" class="theme-button" type="button" aria-label="تغيير لون الخلفية">
+        تغيير المظهر
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
